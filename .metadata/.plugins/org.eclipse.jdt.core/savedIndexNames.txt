@@ -74,7 +74,6 @@ INDEX VERSION 1.134+C:\Users\user\Documents\sharabha\Microservices\.metadata\.pl
 1066537511.index
 2132445878.index
 3793430496.index
-3845730680.index
 1181561446.index
 1760824110.index
 505811178.index

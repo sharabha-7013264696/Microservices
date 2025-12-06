@@ -1,0 +1,5 @@
+package com.flm.foods.model;
+
+public class DeliveryPerson {
+
+}

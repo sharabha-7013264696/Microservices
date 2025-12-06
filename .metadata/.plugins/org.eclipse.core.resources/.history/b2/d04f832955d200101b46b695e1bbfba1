@@ -1,0 +1,14 @@
+package com.flmfoods.builder;
+
+import com.flmfoods.dto.RestaurantRequestDto;
+import com.flmfoods.model.Restaurant;
+
+public class RestaurantBuilder {
+ public static Restaurant buildRestaurantFromRequestDto(RestaurantRequestDto restaurantRequestDto) {
+	 return Restaurant.builder()
+			 .restaurantName(restaurantRequestDto.getRestaurantName())
+			 .phoneNum(restaurantRequestDto.getPhoneNum())
+			 
+			 .build()
+ }
+}
